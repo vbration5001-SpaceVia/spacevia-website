@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>스페이스비아 SpaceVia · 교통계획·대중교통 엔지니어링 컨설팅</title>
-<meta name="description" content="스페이스비아는 교통계획·대중교통·DRT·철도·스마트시티 분야의 엔지니어링 컨설팅 회사입니다. 과업의 데이터로 지자체용 교통 진단 도구를 만듭니다. 경기도 용인.">
+<meta name="description" content="스페이스비아는 경기도 용인의 교통계획·대중교통 컨설팅 회사입니다. 시내버스 노선 개편, DRT, 철도 타당성, 생활권 접근성 진단을 수행합니다. 사무실: 기흥ICT밸리 SK V1 (기흥역).">
 <meta property="og:title" content="스페이스비아 SpaceVia · 교통 엔지니어링 컨설팅">
 <meta property="og:description" content="사람이 오가는 길을 조사하고, 계획하고, 다시 설계합니다.">
 <meta property="og:type" content="website">
@@ -40,121 +40,87 @@ footer.svf{background:#F9FAFB;border-top:1px solid #E5E8EB;padding:48px 0 64px;f
 .svf-logo{color:#8B95A1;margin-bottom:10px}.svf-logo>svg{height:20px;width:auto;display:block}
 @media(max-width:760px){.svf-in{padding:0 16px}}
 
+
 :root{--navy:#0D2350;--blue:#3366F0;--ink:#191F28;--g7:#4E5968;--g6:#6B7684;--g5:#8B95A1;--g1:#F2F4F6;--g0:#F9FAFB;--line:#E5E8EB}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;word-break:keep-all;letter-spacing:-.02em}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;word-break:keep-all;letter-spacing:-.02em;line-height:1.65}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.w{max-width:1080px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+h2{font-size:34px;line-height:1.25;font-weight:800;letter-spacing:-.03em;margin-bottom:12px}
+.sub{font-size:17px;color:var(--g6);max-width:640px}
+.btn{display:inline-block;padding:14px 22px;border-radius:14px;font-weight:700;font-size:16px}
+.b1{background:var(--blue);color:#fff}.b2{background:var(--g1);color:var(--g7)}
+@media(max-width:760px){.w{padding:0 18px}section{padding:64px 0}h2{font-size:26px}}
 /* hero */
-.hero{padding:140px 0 120px;text-align:center}
-.eyebrow{display:inline-block;font-size:15px;font-weight:600;color:var(--blue);margin-bottom:24px}
-h1{font-size:clamp(40px,6.4vw,68px);font-weight:700;line-height:1.28;letter-spacing:-.035em}
-.hero p{margin-top:28px;font-size:clamp(17px,2vw,21px);line-height:1.65;color:var(--g7)}
-.btns{margin-top:44px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-.btn{padding:16px 26px;border-radius:14px;font-size:17px;font-weight:600}
-.btn.p{background:var(--blue);color:#fff}.btn.s{background:var(--g1);color:var(--g7)}
-/* sections */
-section.blk{padding:120px 0}
-section.alt{background:var(--g0)}
-.kicker{font-size:17px;font-weight:600;color:var(--blue);margin-bottom:14px}
-h2{font-size:clamp(30px,4.4vw,46px);font-weight:700;line-height:1.35;letter-spacing:-.03em}
-.lead{margin-top:20px;font-size:19px;line-height:1.7;color:var(--g6)}
-/* stats */
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:64px}
-.stat{padding:8px 0}
-.stat b{display:block;font-size:clamp(34px,4.4vw,48px);font-weight:700;color:var(--ink);letter-spacing:-.03em}
-.stat span{font-size:16px;color:var(--g6)}
-/* cards */
-.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:64px}
-.card{background:#fff;border-radius:28px;padding:40px 36px 44px;transition:transform .25s}
-section:not(.alt) .card{background:var(--g1)}
-.card.wide{grid-column:1/-1}
-.card:hover{transform:translateY(-4px)}
-.ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;margin-bottom:28px;font-size:22px;font-weight:700;color:#fff}
-.card h3{font-size:24px;font-weight:700;letter-spacing:-.025em}
-.card .en{font-size:14px;color:var(--g5);margin-top:6px;font-weight:500;letter-spacing:0}
-.card p{margin-top:18px;font-size:17px;line-height:1.7;color:var(--g7)}
-/* tech & way */
-.flow4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:56px}
-.flow4>div{background:var(--g1);border-radius:24px;padding:28px 24px}
-section.alt .flow4>div{background:#fff}
-.flow4 span{font-size:14px;font-weight:600;color:var(--blue)}
-.flow4 h3{font-size:20px;font-weight:700;margin-top:8px;letter-spacing:-.025em}
-.flow4 p{margin-top:10px;font-size:16px;line-height:1.65;color:var(--g7)}
-.qs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
-.qs p{font-size:17px;font-weight:600;color:var(--navy);padding:22px 24px;border-radius:20px;border:1px solid var(--line);line-height:1.55}
-.fn{margin-top:24px;font-size:14px;color:var(--g5)}
-@media(max-width:960px){.flow4{grid-template-columns:repeat(2,1fr)}.qs{grid-template-columns:1fr}}
-@media(max-width:520px){.flow4{grid-template-columns:1fr}}
-/* expertise */
-.xgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:56px}
-.xf{background:#fff;border-radius:22px;padding:26px 22px}
-.xf h3{font-size:18px;font-weight:700;letter-spacing:-.025em}
-.xc{display:flex;gap:4px;flex-wrap:wrap;margin-top:10px}
-.xt{font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px}
-.x-연구{background:#EEE9FB;color:#5B46B5}.x-발주{background:#E8EEFF;color:#2A4FD6}.x-수행{background:#E3F4EC;color:#1D7A4E}
-.xf p{margin-top:12px;font-size:14.5px;line-height:1.6;color:var(--g7)}
-@media(max-width:960px){.xgrid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:520px){.xgrid{grid-template-columns:1fr}}
-/* vision */
-.steps{margin-top:64px;display:grid;gap:12px}
-.step{display:grid;grid-template-columns:120px 1fr;gap:24px;align-items:start;padding:36px;border-radius:24px;background:var(--g1)}
-.step .n{font-size:15px;font-weight:600;color:var(--blue)}
-.step .n em{display:block;font-style:normal;font-size:28px;color:var(--ink);font-weight:700;margin-top:4px}
-.step h3{font-size:22px;font-weight:700}
-.step p{margin-top:10px;font-size:17px;line-height:1.7;color:var(--g7)}
-.step.hl{background:var(--navy);color:#fff}
-.step.hl p{color:#C9D2E3}.step.hl .n{color:#8FB0FF}.step.hl .n em{color:#fff}
-/* principal */
-.pp{display:grid;grid-template-columns:1fr 1.3fr;gap:64px;align-items:start}
-.pp dl{display:grid;grid-template-columns:72px 1fr;row-gap:22px;margin-top:8px}
-.pp dt{font-size:15px;color:var(--g5);padding-top:2px}
-.pp dd{font-size:18px;font-weight:500;line-height:1.55}
-.more{display:inline-flex;align-items:center;gap:6px;margin-top:36px;font-size:17px;font-weight:600;color:var(--blue)}
+.hero{padding:88px 0 72px}
+.hero .w{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center}
+.hero small{display:block;font-size:15px;font-weight:700;color:var(--blue);margin-bottom:16px}
+.hero h1{font-size:42px;line-height:1.22;font-weight:800;letter-spacing:-.035em;margin-bottom:22px}
+.hero p{font-size:18px;color:var(--g7);margin-bottom:32px}
+.hero .bt{display:flex;gap:8px;flex-wrap:wrap}
+.facts{background:var(--navy);color:#fff;border-radius:24px;padding:32px}
+.facts dt{font-size:13px;color:#9FB0D6;margin-top:18px}.facts dt:first-child{margin-top:0}
+.facts dd{font-size:19px;font-weight:700;line-height:1.4}
+@media(max-width:860px){.hero .w{grid-template-columns:1fr;gap:36px}.hero h1{font-size:34px}.hero{padding:56px 0 48px}}
+/* office strip */
+.strip{background:var(--g0);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0}
+.strip .w{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;font-size:16px}
+.strip b{color:var(--navy)}.strip a{color:var(--blue);font-weight:700}
+/* work */
+.wks{margin-top:40px;border-top:2px solid var(--ink)}
+.wk{display:grid;grid-template-columns:220px 1fr 260px;gap:28px;padding:26px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.wk h3{font-size:20px;font-weight:800}.wk p{color:var(--g7)}.wk span{font-size:14px;color:var(--g6)}
+@media(max-width:860px){.wk{grid-template-columns:1fr;gap:6px}}
+/* ceo */
+.ceo{background:var(--g0)}
+.ceo .top{display:grid;grid-template-columns:1fr 1.3fr;gap:48px;margin-bottom:44px}
+.tl div{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.tl b{color:var(--navy)}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;font-size:15px}
+th,td{padding:14px 16px;border-bottom:1px solid var(--line);text-align:left}
+th{font-size:13px;color:var(--g6);font-weight:600;background:#fff}
+td:nth-child(n+2):not(.ex),th:nth-child(n+2):not(:last-child){text-align:right;width:64px;font-variant-numeric:tabular-nums;font-weight:700}
+td:first-child{font-weight:700}.ex{color:var(--g6)}
+.more{display:inline-block;margin-top:20px;color:var(--blue);font-weight:700}
+@media(max-width:860px){.ceo .top{grid-template-columns:1fr;gap:24px}.ex,th:last-child{display:none}td,th{padding:12px 10px}}
+.ppl{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px;margin-top:36px}
+.pp{background:#fff;border-radius:20px;padding:28px}
+.pp span{font-size:13px;font-weight:700;color:var(--blue)}.pp h3{font-size:22px;margin:4px 0 10px}.pp p{color:var(--g7);font-size:15px}
+.pp a{display:inline-block;margin-top:12px;color:var(--blue);font-weight:700;font-size:15px}
+.pp:first-child{background:var(--navy)}.pp:first-child h3{color:#fff}.pp:first-child p{color:#C4CFEA}.pp:first-child span{color:#9FB0D6}
+@media(max-width:860px){.ppl{grid-template-columns:1fr}}
+/* news */
+.news{margin-top:32px;border-top:2px solid var(--ink)}
+.nw{display:grid;grid-template-columns:120px 1fr;gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.nw time{color:var(--g6);font-size:15px;font-variant-numeric:tabular-nums}
+.nw .tg{font-size:13px;font-weight:700;color:var(--blue)}.nw h3{font-size:18px;margin:2px 0 4px}.nw p{color:var(--g7);font-size:15px}
+@media(max-width:600px){.nw{grid-template-columns:1fr;gap:4px}}
+/* location */
+.loc .w{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:start}
+.addr{font-size:22px;font-weight:800;line-height:1.45;margin:20px 0 6px}
+.when{display:inline-block;background:#EAF0FF;color:var(--blue);font-weight:700;font-size:14px;padding:5px 10px;border-radius:8px}
+.how{margin:28px 0;border-top:1px solid var(--line)}
+.how div{display:grid;grid-template-columns:72px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:16px}
+.how b{color:var(--g6);font-weight:600}
+.maps{display:flex;gap:8px;flex-wrap:wrap}
+.map{width:100%;aspect-ratio:4/3;border:0;border-radius:20px;background:var(--g1) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='40'%3E%3Ctext x='160' y='24' font-family='sans-serif' font-size='14' fill='%238B95A1' text-anchor='middle'%3E지도는 실제 홈페이지에서 표시됩니다%3C/text%3E%3C/svg%3E") center no-repeat}
+@media(max-width:860px){.loc .w{grid-template-columns:1fr;gap:28px}.addr{font-size:19px}}
+/* company + notice */
+.co{background:var(--g0)}
+.co .w{display:grid;grid-template-columns:1.3fr 1fr;gap:48px}
+.info div{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}
+.info dt{color:var(--g6)}.info dd{font-weight:600}
+.nt{background:#fff;border-radius:20px;padding:28px;font-size:15px;color:var(--g7)}
+.nt h3{font-size:18px;color:var(--ink);margin-bottom:8px}.nt .em{margin-top:16px;padding:14px;background:var(--g1);border-radius:12px;text-align:center;color:var(--g6)}
+@media(max-width:860px){.co .w{grid-template-columns:1fr;gap:28px}}
 /* contact */
-.contact{text-align:center;padding:140px 0}
-.contact h2{font-size:clamp(32px,5vw,52px)}
-/* reveal */
-.js .rv{opacity:.001;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
-.js .rv.on{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}}
-
-@media(max-width:760px){
- .hero{padding:96px 0 80px}
- section.blk{padding:88px 0}
- .stats{grid-template-columns:1fr;gap:28px}
- .cards{grid-template-columns:1fr}
- .card{padding:32px 26px 36px;border-radius:24px}
- .step{grid-template-columns:1fr;gap:12px;padding:28px 24px}
- .pp{grid-template-columns:1fr;gap:32px}
- .lead br,h1 br.d,h2 br.d{display:none}
-}
-
-.wrap{padding:0 24px}
-@media(max-width:760px){.wrap{padding:0 16px}}
-.info{margin-top:48px;display:grid;gap:0}
-.info div{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
-.info div:last-child{border-bottom:0}
-.info dt{font-size:16px;color:var(--g5)}
-.info dd{font-size:18px;font-weight:500;line-height:1.55}
-.notice{margin-top:48px;background:#fff;border-radius:28px;padding:40px 36px}
-.notice p{font-size:17px;line-height:1.75;color:var(--g7)}
-.notice .empty{margin-top:28px;padding:32px;border-radius:18px;background:var(--g1);text-align:center;color:var(--g5);font-size:16px}
-.mail{display:inline-block;margin-top:24px;font-size:clamp(20px,3vw,26px);font-weight:700;color:var(--blue);user-select:all}
-@media(max-width:760px){.info div{grid-template-columns:84px 1fr}.info dd{font-size:16px}.notice{padding:28px 22px;border-radius:24px}}
-
-/* 소식 (AI 오피스가 갱신) */
-.news{margin-top:40px;display:grid;gap:14px}
-.nw{display:grid;grid-template-columns:132px 1fr;gap:20px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px 28px}
-.alt .nw{background:#fff}.blk:not(.alt) .nw{background:var(--g0)}
-.nw time{font-size:15px;font-weight:600;color:var(--g5);padding-top:3px}
-.nw .tg{display:inline-block;font-size:13px;font-weight:700;color:var(--blue);background:#EBF0FE;border-radius:8px;padding:2px 9px;margin-bottom:8px}
-.nw h3{margin:0;font-size:20px;line-height:1.45;letter-spacing:-.02em;color:var(--ink)}
-.nw p{margin:6px 0 0;font-size:16px;line-height:1.7;color:var(--g6)}
-.nw.new{border-color:var(--blue);box-shadow:0 0 0 3px rgba(51,102,240,.12)}
-@media(max-width:640px){.nw{grid-template-columns:1fr;gap:6px;padding:20px}}
-</style></head><body>
+.ct{background:var(--navy);color:#fff;text-align:left}
+.ct h2{color:#fff}.ct p{color:#C4CFEA;font-size:17px;margin-bottom:28px}
+.ct a.btn{background:#fff;color:var(--navy)}
+</style>
+</head>
+<body>
 <header class="svh" id="svh"><div class="svh-in"><a class="svh-logo" href="index.html" aria-label="SpaceVia 홈"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SpaceVia 스페이스비아" viewBox="-137.8 11.6 697.9 134"><defs><mask id="svD2h" maskUnits="userSpaceOnUse" x="-17.716623672230654" y="1.6015629742033468" width="587.9148406676783" height="149.73843702579666"><rect x="-17.716623672230654" y="1.6015629742033468" width="587.9148406676783" height="149.73843702579666" fill="#fff"/><polygon points="16.3,139.34 22.3,139.34 68.4,13.601562974203347 62.4,13.601562974203347" fill="#000"/><polygon points="383.2,139.34 389.2,139.34 435.3,13.601562974203347 429.3,13.601562974203347" fill="#000"/></mask></defs><svg x="-127.8" y="21.6" width="108.1" height="109.7" viewBox="0 0 340.0 345.0"><g transform="translate(10.882,8.235) scale(0.147059) translate(0,2190.000) scale(0.1,-0.1)" fill="currentColor"><path d="M20910 21090 c-8 -5 -37 -18 -65 -29 -27 -10 -223 -104 -435 -209
 -442 -218 -1098 -522 -1126 -522 -7 0 -373 -165 -513 -231 -68 -33 -125 -59
 -127 -59 -1 0 -105 -50 -231 -111 -125 -61 -289 -137 -363 -169 -114 -49 -321
@@ -283,99 +249,43 @@ c44 -26 121 -113 162 -185 111 -196 194 -329 462 -740 186 -284 308 -475 475
 -225 683 196 651 38 -2 74 -13 101 -28z m-6944 -5366 c87 -16 231 -92 300
 -160 245 -240 110 -668 -234 -742 -81 -17 -219 -4 -306 28 -97 36 -178 109
 -224 203 l-32 66 0 130 0 130 33 75 c95 214 255 308 463 270z"/></g></svg><path d="M34.70691957511381 111.52105462822459Q25.265864946889227 111.52105462822459 16.518945371775416 109.18451441578149Q7.772025796661609 106.8479742033384 2.2833763277693477 103.12316388467374L9.448649468892262 87.0022382397572Q14.641433990895296 90.36291350531107 21.423501517450685 92.45858877086494Q28.205569044006072 94.55426403641881 34.85864946889226 94.55426403641881Q39.41789074355083 94.55426403641881 42.126119119878595 93.76911608497724Q44.83434749620637 92.98396813353565 46.09742792109257 91.57107738998482Q47.360508345978765 90.15818664643399 47.360508345978765 88.2920257966616Q47.360508345978765 85.69 44.982238239757216 84.15571699544765Q42.603968133535666 82.6214339908953 38.72363050075873 81.62575872534143Q34.84329286798179 80.63008345978756 30.196752655538695 79.6438808801214Q25.550212443095603 78.65767830045525 20.865739757207894 77.13474582701062Q16.181267071320185 75.611813353566 12.30092943854325 73.13301593323217Q8.420591805766312 70.65421851289832 6.042321699544765 66.59748861911987Q3.6640515933232165 62.540758725341426 3.6640515933232165 56.38075872534142Q3.6640515933232165 49.537974203338386 7.4401062215478 43.8919195751138Q11.216160849772383 38.24586494688923 18.798607738998484 34.862405159332326Q26.381054628224582 31.478945371775424 37.78316388467375 31.478945371775424Q45.28594840667679 31.478945371775424 52.602867981790595 33.163080424886196Q59.91978755690441 34.84721547799697 65.62843702579666 38.22308042488618L58.97902883156297 54.30227617602428Q53.463839150227614 51.33987101669196 48.07763657056145 49.89280349013657Q42.6914339908953 48.44573596358118 37.59729893778452 48.44573596358118Q33.106327769347494 48.44573596358118 30.360166919575114 49.37881638846737Q27.61400606980273 50.311896813353556 26.405925644916543 51.85565250379362Q25.197845220030352 53.399408194233686 25.197845220030352 55.299704097116845Q25.197845220030352 57.825864946889226 27.5761153262519 59.32221547799696Q29.954385432473448 60.81856600910471 33.83472306525038 61.75924127465858Q37.71506069802731 62.69991654021244 42.39953338391502 63.66525417298938Q47.08400606980273 64.63059180576631 51.73054628224583 66.13645675265553Q56.37708649468893 67.64232169954477 60.25742412746587 70.10405159332322Q64.1377617602428 72.56578148710167 66.51603186646435 76.58457890743551Q68.8943019726859 80.60337632776935 68.8943019726859 86.65337632776935Q68.8943019726859 93.38616084977238 65.10117981790592 99.03221547799697Q61.30805766312595 104.67827010622155 53.74647572078908 108.09966236722306Q46.1848937784522 111.52105462822459 34.70691957511381 111.52105462822459Z M117.59400606980273 110.9634597875569Q109.98881638846737 110.9634597875569 104.60073596358117 107.64259484066767Q99.21265553869499 104.32172989377845 96.43423748103186 97.515Q93.65581942336874 90.70827010622155 93.65581942336874 80.20894537177541Q93.65581942336874 69.52375569044005 96.28630500758726 62.734093323216996Q98.91679059180576 55.94443095599393 104.26693854324733 52.66149848254931Q109.61708649468892 49.378566009104695 117.59400606980273 49.378566009104695Q125.75295144157815 49.378566009104695 132.3870864946889 53.15649848254931Q139.02122154779968 56.93443095599393 142.9470864946889 63.834093323217Q146.87295144157815 70.73375569044006 146.87295144157815 80.20894537177541Q146.87295144157815 89.68413505311077 142.9470864946889 96.58379742033384Q139.02122154779968 103.48345978755691 132.3870864946889 107.2234597875569Q125.75295144157815 110.9634597875569 117.59400606980273 110.9634597875569ZM80.14067526555387 131.34V50.3420257966616H100.03581942336874V60.53012898330804L99.9410091047041 80.24308042488619L101.04100910470409 99.95603186646434V131.34ZM113.19008345978756 94.33426403641882Q116.72518968133535 94.33426403641882 119.53962063732928 92.68998103186647Q122.3540515933232 91.0456980273141 124.03246965098634 87.85953717754172Q125.71088770864947 84.67337632776935 125.71088770864947 80.20894537177541Q125.71088770864947 75.63451441578148 124.03246965098634 72.4654210925645Q122.3540515933232 69.2963277693475 119.53962063732928 67.65204476479514Q116.72518968133535 66.00776176024279 113.19008345978756 66.00776176024279Q109.65497723823975 66.00776176024279 106.84054628224582 67.65204476479514Q104.0261153262519 69.2963277693475 102.34769726858877 72.4654210925645Q100.66927921092564 75.63451441578148 100.66927921092564 80.20894537177541Q100.66927921092564 84.67337632776935 102.34769726858877 87.85953717754172Q104.0261153262519 91.0456980273141 106.84054628224582 92.68998103186647Q109.65497723823975 94.33426403641882 113.19008345978756 94.33426403641882Z M195.10210925644918 110.0V98.88624430955994L193.7175948406677 96.16278452200304V75.7179742033384Q193.7175948406677 70.73767830045523 190.68124430955993 68.05219271623672Q187.6448937784522 65.3667071320182 181.11700303490136 65.3667071320182Q176.7397875569044 65.3667071320182 172.35497723823977 66.73411229135053Q167.97016691957512 68.10151745068285 164.86362670713203 70.47219271623672L157.8652731411229 56.36924127465857Q162.94046282245827 52.96683611532625 170.0203148710167 51.172701062215474Q177.10016691957512 49.378566009104695 184.1401669195751 49.378566009104695Q198.66025037936268 49.378566009104695 206.6390895295903 56.018418057663126Q214.6179286798179 62.65827010622155 214.6179286798179 76.90902883156298V110.0ZM177.57421851289834 110.9634597875569Q170.44316388467377 110.9634597875569 165.49316388467378 108.53586494688923Q160.54316388467376 106.10827010622155 157.9619613050076 101.9586077389985Q155.38075872534142 97.80894537177542 155.38075872534142 92.6730804248862Q155.38075872534142 87.15029590288316 158.14594840667678 83.13149848254932Q160.91113808801214 79.11270106221548 166.76012518968133 76.93736342943853Q172.60911229135053 74.7620257966616 181.78843702579667 74.7620257966616H195.93278452200303V85.72797420333839H184.69025037936268Q179.63792867981792 85.72797420333839 177.60105083459788 87.35139226100152Q175.56417298937785 88.97481031866465 175.56417298937785 91.77789074355083Q175.56417298937785 94.448186646434 177.65413125948407 96.11333459787556Q179.7440895295903 97.77848254931715 183.3816009104704 97.77848254931715Q186.8332473444613 97.77848254931715 189.6438808801214 96.0791995447648Q192.4545144157815 94.37991654021245 193.7175948406677 90.86375569044006L196.6003793626707 98.54097116843703Q194.96556904400606 104.70481031866464 190.1748937784522 107.83413505311077Q185.38421851289831 110.9634597875569 177.57421851289834 110.9634597875569Z M260.41581942336876 110.9634597875569Q250.48544006069804 110.9634597875569 242.74558801213962 107.03759484066768Q235.0057359635812 103.11172989377845 230.61141122913506 96.11913505311077Q226.21708649468894 89.12654021244309 226.21708649468894 80.13308042488619Q226.21708649468894 71.10548558421851 230.61141122913506 64.16789074355083Q235.0057359635812 57.23029590288316 242.74558801213962 53.30443095599392Q250.48544006069804 49.378566009104695 260.41581942336876 49.378566009104695Q270.5624430955994 49.378566009104695 277.92868740515934 53.664810318664635Q285.29493171471927 57.95105462822458 288.4014719271624 65.73075872534142L272.25776176024283 74.03016691957512Q270.11468133535664 69.85016691957512 267.0271282245827 67.92896433990896Q263.9395751138088 66.00776176024279 260.30581942336875 66.00776176024279Q256.7365781487102 66.00776176024279 253.77421471927164 67.65204476479514Q250.8118512898331 69.2963277693475 249.09550075872534 72.42748861911988Q247.3791502276176 75.55864946889227 247.3791502276176 80.13308042488619Q247.3791502276176 84.70751138088012 249.09550075872534 87.87660470409712Q250.8118512898331 91.04569802731412 253.77421471927164 92.68998103186647Q256.7365781487102 94.33426403641882 260.30581942336875 94.33426403641882Q263.9395751138088 94.33426403641882 267.0271282245827 92.43012898330804Q270.11468133535664 90.52599393019727 272.25776176024283 86.3118588770865L288.4014719271624 94.61126707132019Q285.29493171471927 102.35683611532625 277.92868740515934 106.66014795144157Q270.5624430955994 110.9634597875569 260.41581942336876 110.9634597875569Z M329.746282245827 110.9634597875569Q319.19003793626706 110.9634597875569 311.302253414264 106.96172989377845Q303.41446889226097 102.96 299.07514415781486 95.96740515933232Q294.7358194233687 88.97481031866465 294.7358194233687 80.13308042488619Q294.7358194233687 71.13962063732929 299.00307663125943 64.18495827010622Q303.2703338391502 57.23029590288316 310.71811836115324 53.30443095599392Q318.16590288315626 49.378566009104695 327.5045523520485 49.378566009104695Q336.3121471927162 49.378566009104695 343.55699924127464 52.98390364188164Q350.80185128983305 56.589241274658576 355.1108383915023 63.4851062215478Q359.41982549317146 70.38097116843703 359.41982549317146 80.26962063732928Q359.41982549317146 81.41894537177542 359.32689301972687 82.84327010622155Q359.2339605462822 84.26759484066768 359.1239605462822 85.45105462822458H311.89231411229133V74.4851062215478H348.0403338391502L340.0898710166919 77.57270106221549Q340.1240060698027 73.5065402124431 338.5347230652503 70.53658194233688Q336.945440060698 67.56662367223066 334.18221168437026 65.90147572078908Q331.41898330804247 64.2363277693475 327.65628224582696 64.2363277693475Q323.8935811836115 64.2363277693475 321.0753528072837 65.90147572078908Q318.25712443095597 67.56662367223066 316.72284142640365 70.55364946889226Q315.18855842185127 73.54067526555386 315.18855842185127 77.6751062215478V80.86894537177542Q315.18855842185127 85.23097116843702 317.0357738998482 88.44179438543247Q318.8829893778452 91.65261760242792 322.2891502276176 93.33483308042489Q325.69531107739 95.01704855842185 330.3797420333839 95.01704855842185Q334.8328224582701 95.01704855842185 337.97157814871014 93.74637329286799Q341.1103338391502 92.47569802731411 344.11446889226096 89.9002124430956L355.1146358118361 101.35172989377845Q350.8511760242792 106.04759484066768 344.56978376327766 108.5055273141123Q338.28839150227617 110.9634597875569 329.746282245827 110.9634597875569Z M395.97003793626703 110.0 363.03455235204854 33.0H386.5369954476479L414.30999241274657 99.64848254931715H400.43079666160844L428.83725341426396 33.0H450.3293171471927L417.4279666160849 110.0Z M457.7484749620637 110.0V50.3420257966616H478.64880880121393V110.0ZM468.1986418816388 43.76113808801213Q462.4368285280728 43.76113808801213 458.93005690440054 40.5748937784522Q455.42328528072835 37.38864946889227 455.42328528072835 32.68135053110774Q455.42328528072835 27.97405159332321 458.93005690440054 24.78780728376328Q462.4368285280728 21.601562974203347 468.1986418816388 21.601562974203347Q473.96045523520485 21.601562974203347 477.4672268588771 24.60194233687406Q480.9739984825493 27.602321699544774 480.9739984825493 32.30962063732929Q480.9739984825493 37.278649468892255 477.48429438543246 40.51989377845219Q473.99459028831564 43.76113808801213 468.1986418816388 43.76113808801213Z M530.6823975720789 110.0V98.88624430955994L529.2978831562974 96.16278452200304V75.7179742033384Q529.2978831562974 70.73767830045523 526.2615326251896 68.05219271623672Q523.2251820940819 65.3667071320182 516.697291350531 65.3667071320182Q512.3200758725341 65.3667071320182 507.93526555386944 66.73411229135053Q503.5504552352048 68.10151745068285 500.4439150227617 70.47219271623672L493.4455614567526 56.36924127465857Q498.520751138088 52.96683611532625 505.60060318664637 51.172701062215474Q512.6804552352048 49.378566009104695 519.7204552352048 49.378566009104695Q534.2405386949923 49.378566009104695 542.2193778452199 56.018418057663126Q550.1982169954476 62.65827010622155 550.1982169954476 76.90902883156298V110.0ZM513.154506828528 110.9634597875569Q506.02345220030344 110.9634597875569 501.07345220030345 108.53586494688923Q496.12345220030346 106.10827010622155 493.54224962063734 101.9586077389985Q490.96104704097115 97.80894537177542 490.96104704097115 92.6730804248862Q490.96104704097115 87.15029590288316 493.7262367223065 83.13149848254932Q496.49142640364187 79.11270106221548 502.34041350531106 76.93736342943853Q508.18940060698026 74.7620257966616 517.3687253414264 74.7620257966616H531.5130728376328V85.72797420333839H520.2705386949924Q515.2182169954476 85.72797420333839 513.1813391502276 87.35139226100152Q511.14446130500755 88.97481031866465 511.14446130500755 91.77789074355083Q511.14446130500755 94.448186646434 513.2344195751137 96.11333459787556Q515.3243778452199 97.77848254931715 518.9618892261001 97.77848254931715Q522.413535660091 97.77848254931715 525.2241691957511 96.0791995447648Q528.0348027314112 94.37991654021245 529.2978831562974 90.86375569044006L532.1806676783004 98.54097116843703Q530.5458573596358 104.70481031866464 525.7551820940819 107.83413505311077Q520.964506828528 110.9634597875569 513.154506828528 110.9634597875569Z" fill="currentColor" mask="url(#svD2h)"/></svg></a><nav class="svh-nav"><a href="index.html" aria-current="page">회사 소개</a><a href="about.html">대표 소개</a><a href="work.html">수행 이력</a><a class="svh-cta" href="index.html#contact">문의하기</a></nav></div></header>
-<section class="hero"><div class="wrap">
- <div class="eyebrow rv">교통·모빌리티 컨설팅 · 2026년 9월 설립</div>
- <h1 class="rv">사람이 오가는 길을<br>다시 설계합니다</h1>
- <p class="rv">교통계획, 대중교통, DRT, 철도, 스마트시티까지.<br>현장에서 모은 데이터와 직접 만든 진단 도구로 <br class="d">지자체와 공공기관의 이동 문제를 풉니다.</p>
- <div class="btns rv"><a class="btn p" href="#contact">과업 문의하기</a><a class="btn s" href="#biz">사업 영역 보기</a></div>
-</div></section>
-
-<section class="blk alt"><div class="wrap">
- <div class="kicker rv">SpaceVia</div>
- <h2 class="rv">길 없는 공간은 없고,<br>공간 없는 길도 없습니다</h2>
- <p class="lead rv">Space는 공간, Via는 길입니다. <br>스페이스비아는 공간과 길을 하나로 보고 교통을 설계합니다.</p>
- <div class="stats">
-  <div class="stat rv"><b>교통공학 박사</b><span>대표이사 학위</span></div>
-  <div class="stat rv"><b>특급</b><span>교통 분야 엔지니어링기술자</span></div>
-  <div class="stat rv"><b>9년</b><span>서울시 교통운영과장 (개방형)</span></div>
+<main>
+<section class="hero"><div class="w">
+ <div>
+  <small>교통계획 · 대중교통 컨설팅</small>
+  <h1>버스 노선부터 철도 타당성까지,<br>지자체 교통 과업을 수행합니다</h1>
+  <p>스페이스비아는 경기도 용인의 교통 컨설팅 회사입니다. 교통 컨설팅 현장에서 여러 해 함께 과업을 해 온 연구진이 모여, 진행하던 과업을 이어서 수행하고 새 과업을 맡습니다.</p>
+  <div class="bt"><a class="btn b1" href="#contact">과업 문의</a><a class="btn b2" href="#location">오시는 길</a></div>
  </div>
-</div></section>
-
-<section class="blk" id="biz"><div class="wrap">
- <div class="kicker rv">사업 영역</div>
- <h2 class="rv">컨설팅이 데이터를 만들고, <br class="d">그 데이터로 도구를 만듭니다</h2>
- <div class="cards">
-  <div class="card rv wide"><div class="ic" style="background:#3366F0">01</div><h3>교통 · 대중교통 컨설팅</h3><div class="en">Transport Consulting</div><p>시내버스 노선체계 개편과 운영 진단, 대중교통 기본계획과 광역교통체계, 철도 사전타당성과 철도망 계획을 수행합니다.</p></div>
-  <div class="card rv"><div class="ic" style="background:#0D2350">02</div><h3>DRT · 자율주행 DRT</h3><div class="en">DRT &amp; Autonomous DRT</div><p>수요응답형 교통의 도입 타당성과 운영계획, 농촌형 교통모델, 자율주행 DRT의 도입·실증 계획을 세웁니다. 규제 실증특례까지 다룹니다.</p></div>
-  <div class="card rv"><div class="ic" style="background:#7C5CFA">03</div><h3>스마트시티</h3><div class="en">Smart City Mobility</div><p>스마트시티 사업의 모빌리티 분야를 기획부터 실시설계까지 맡습니다. 컨소시엄의 교통·운영 파트너로 자율주행 DRT와 통합 모빌리티 서비스를 계획하고, 본사업 운영으로 이어갑니다.</p></div>
-  <div class="card rv wide"><div class="ic" style="background:#F59E0B">04</div><h3>생활권 · 농촌 접근성 진단</h3><div class="en">Living-Zone Accessibility</div><p>행정리·마을 단위로 병원·약국·장보기·공공기관까지의 접근 여건을 측정하고 등급을 매깁니다. 농촌 중심지와 배후마을, 농어촌 서비스기준 대응에 씁니다. <a href="#tech" style="color:var(--blue);font-weight:600">핵심기술 보기 →</a></p></div>
-  <div class="card rv"><div class="ic" style="background:#14B8A6">05</div><h3>맞춤형 교통 진단 도구</h3><div class="en">Diagnostic Tools</div><p>과업 데이터로 지자체와 공공기관이 바로 쓰는 웹 도구를 만듭니다. 교통민원 즉시진단, 교통 지도·대시보드처럼 한 번 만든 모델을 다른 지역으로 넓힙니다.</p></div>
-  <div class="card rv"><div class="ic" style="background:#64748B">06</div><h3>교통 분석 소프트웨어</h3><div class="en">Analysis Software</div><p>도로용량 분석 소프트웨어를 직접 개발해 보급합니다. 판매와 유지보수, 사용자 교육까지 맡습니다.</p></div>
- </div>
-</div></section>
-
-<section class="blk alt" id="tech"><div class="wrap">
- <div class="kicker rv">핵심기술</div>
- <h2 class="rv">평균이 아니라 <br class="d">마을을 봅니다</h2>
- <p class="lead rv">생활권 접근성 · 정책 즉시진단. 읍·면 평균에 가려진 마을 하나하나의 생활 여건을 숫자로 보여 드립니다.</p>
- <div class="flow4">
-  <div class="rv"><span>STEP 1</span><h3>생활권을 나눕니다</h3><p>행정리·마을 단위로 실제 생활권을 구획합니다.</p></div>
-  <div class="rv"><span>STEP 2</span><h3>시설을 잇습니다</h3><p>병원·약국·장보기·공공기관과 대중교통을 연결합니다.</p></div>
-  <div class="rv"><span>STEP 3</span><h3>등급을 매깁니다</h3><p>마을별 접근 여건을 등급화하고 사각지대를 찾습니다.</p></div>
-  <div class="rv"><span>STEP 4</span><h3>대안을 비교합니다</h3><p>노선·DRT·거점 신설의 효과를 즉시 비교합니다.</p></div>
- </div>
- <div class="qs">
-  <p class="rv">“이 마을에서 병원까지 대중교통으로 몇 분입니까?”</p>
-  <p class="rv">“우리 군에서 가장 불편한 마을은 어디입니까?”</p>
-  <p class="rv">“DRT를 넣으면 몇 개 마을이 나아집니까?”</p>
- </div>
- <p class="fn rv">※ 특허 출원을 준비 중인 기술로, 결과와 활용 방식만 소개합니다.</p>
-</div></section>
-
-<section class="blk" id="way"><div class="wrap">
- <div class="kicker rv">일하는 방식</div>
- <h2 class="rv">발주처가 <br class="d">기다리지 않도록 일합니다</h2>
- <p class="lead rv">반복 업무는 AI 업무체계가 맡고, 사람은 현장과 판단에 시간을 씁니다. <br>입찰 공고 선별, 데이터 정리, 보고서 초안, 행정 점검을 AI가 먼저 처리합니다.</p>
- <div class="flow4">
-  <div class="rv"><span>착수</span><h3>첫 주에 실무자와 붙습니다</h3><p>자료 목록과 협의 창구를 첫 주에 확정합니다.</p></div>
-  <div class="rv"><span>수행</span><h3>중간 결과를 먼저 보여 드립니다</h3><p>최종보고에서 처음 보는 결과가 없게 합니다.</p></div>
-  <div class="rv"><span>검증</span><h3>현장에서 확인합니다</h3><p>데이터와 현장이 다르면 현장을 따릅니다.</p></div>
-  <div class="rv"><span>납품 후</span><h3>계약이 끝나도 답합니다</h3><p>의회 질의·주민 설명·후속 문의에 응대합니다.</p></div>
- </div>
-</div></section>
-
-<section class="blk alt" id="expertise"><div class="wrap">
- <div class="kicker rv">전문 분야</div>
- <h2 class="rv">대표가 24년간 <br class="d">해 온 8개 분야</h2>
- <p class="lead rv">연구하고(2002–2013), 발주하고(2013–2022), 책임지고 수행해 온(2022–) 일입니다. <br>새로 만든 회사지만, 이 분야의 과업을 맡을 수 있는 근거입니다.</p>
- <div class="xgrid"><div class="xf rv"><h3>교통신호 · ITS · 교통운영</h3><div class="xc"><span class="xt x-연구">연구 1</span> <span class="xt x-발주">발주 226</span> <span class="xt x-수행">수행 3</span></div><p>서울시 교통신호체계 운영 · 차세대 신호체계 시범운영, 도시고속도로 교통관리시스템, 미래 모빌리티 교통운영방안</p></div><div class="xf rv"><h3>교통안전 · 보행 · 속도관리</h3><div class="xc"><span class="xt x-발주">발주 53</span></div><p>서울시 교통안전기본계획(3·4차), 안전속도 5030, 사고 잦은 곳 개선, 횡단보도·회전교차로</p></div><div class="xf rv"><h3>대중교통 · 버스 체계</h3><div class="xc"><span class="xt x-연구">연구 1</span> <span class="xt x-발주">발주 26</span> <span class="xt x-수행">수행 21</span></div><p>청주·천안·고양·여수 시내버스 노선 전면개편, 준공영제 성과평가, 중앙버스전용차로·종로BRT</p></div><div class="xf rv"><h3>DRT · 모빌리티 서비스</h3><div class="xc"><span class="xt x-발주">발주 6</span> <span class="xt x-수행">수행 16</span></div><p>평창·영월 DRT 플랫폼 운영, 나주콜버스 시범사업, 산단 스마트셔틀, 전세버스·DRT 실증특례</p></div><div class="xf rv"><h3>철도 · 광역교통</h3><div class="xc"><span class="xt x-연구">연구 6</span> <span class="xt x-수행">수행 10</span></div><p>광주~나주·동탄~청주공항 광역철도 사전타당성, 행복도시권 광역BRT, 철도 예비타당성</p></div><div class="xf rv"><h3>도로 · 타당성 · 교통계획</h3><div class="xc"><span class="xt x-연구">연구 15</span> <span class="xt x-발주">발주 17</span> <span class="xt x-수행">수행 8</span></div><p>도로 예비타당성·정책성 평가, 광화문광장·서울역 교통대책, 미래도로 투자평가체계</p></div><div class="xf rv"><h3>교통 데이터 · 분석 도구</h3><div class="xc"><span class="xt x-연구">연구 17</span> <span class="xt x-발주">발주 23</span> <span class="xt x-수행">수행 2</span></div><p>2012 KHCS·도로용량 분석체계, 국가 여객수요모형(5개년), 경기도 교통DB센터, T-GIS</p></div><div class="xf rv"><h3>해외 · 국제개발협력</h3><div class="xc"><span class="xt x-수행">수행 7</span></div><p>케냐 콘자 스마트시티, 멕시코시티 KSP, 엘살바도르 도시교통(KOICA), 해외건설 시장개척</p></div></div>
- <a class="more rv" href="about.html#expertise">분야별 상세 이력 보기 →</a>
-</div></section>
-
-<section class="blk" id="vision"><div class="wrap">
- <div class="kicker rv">성장 비전</div>
- <h2 class="rv">인건비를 파는 회사에서, <br class="d">쌓이는 자산이 매출을 내는 회사로</h2>
- <div class="steps">
-  <div class="step rv"><div class="n">STEP 1<em>기반</em></div><div><h3>교통 컨설팅</h3><p>교통·DRT·철도 컨설팅으로 현금 흐름을 만들고, 회계·인사·보고 체계를 먼저 세웁니다.</p></div></div>
-  <div class="step rv"><div class="n">STEP 2<em>확장</em></div><div><h3>진단기술 · AI</h3><p>생활권 진단기술의 특허와 벤처 확인을 추진하고, 조사·분석·보고서에 AI를 적용해 같은 인원으로 더 깊고 더 많은 과업을 수행합니다.</p></div></div>
-  <div class="step hl rv"><div class="n">STEP 3<em>자산</em></div><div><h3>데이터 · SaaS · 공간</h3><p>정책 결정을 돕는 데이터 컨설팅의 결과를 진단 도구 구독 서비스와, 데이터로 가치를 확인한 교통 공간 같은 자산으로 남깁니다.</p></div></div>
- </div>
-</div></section>
-
-<section class="blk alt" id="ceo"><div class="wrap pp">
- <div><div class="kicker rv">대표 소개</div><h2 class="rv">강진동</h2><p class="lead rv">대표이사 · Kang Jin-dong</p><div class="btns rv" style="justify-content:flex-start;margin-top:32px"><a class="btn p" href="about.html">대표 소개 자세히 보기</a><a class="btn s" href="work.html">수행 이력 보기</a></div></div>
- <dl class="rv">
-  <dt>학위</dt><dd>교통공학 박사</dd>
-  <dt>자격</dt><dd>교통 분야 특급 엔지니어링기술자</dd>
-  <dt>공직</dt><dd>서울특별시 교통운영과장<br>(개방형 서기관, 9년 · 발주·감독 223건)</dd>
-  <dt>분야</dt><dd>교통계획 · 대중교통 운영 · 수요응답형 교통 · 교통 데이터 분석</dd>
+ <dl class="facts">
+  <dt>설립</dt><dd>2026년 9월 30일</dd>
+  <dt>사무실</dt><dd>기흥ICT밸리 SK V1 · 기흥역<br>2027년 1월 17일 입주</dd>
+  <dt>사람</dt><dd>교통계획·대중교통·DRT·데이터 분석 연구진<br>자문 교통기술사</dd>
+  <dt>조달 등록</dt><dd>나라장터 학술·연구용역</dd>
  </dl>
 </div></section>
 
-<section class="blk" id="news"><div class="wrap">
- <div class="kicker rv">소식</div>
- <h2 class="rv">SpaceVia의 요즘</h2>
- <div class="news rv">
+<div class="strip"><div class="w"><span><b>2027년 1월 17일</b>부터 기흥역 앞 기흥ICT밸리 SK V1 A동 26층에서 일합니다.</span><a href="#location">위치 보기 →</a></div></div>
+
+<section id="work"><div class="w">
+ <h2>맡는 일</h2>
+ <p class="sub">지자체와 공공기관이 발주하는 교통 계획·운영 과업을 수행합니다. 과업에서 쌓은 자료로 지자체가 다시 쓸 수 있는 진단 도구도 만듭니다.</p>
+ <div class="wks"><div class="wk"><h3>대중교통·버스</h3><p>시내버스 노선체계 개편, 준공영제 성과평가, 대중교통 기본계획</p><span>대표 사례 · 청주·천안·고양·여수 노선 개편</span></div><div class="wk"><h3>DRT·농촌 교통</h3><p>수요응답형 교통 도입 타당성과 운영계획, 농촌형 교통모델, 자율주행 DRT 실증 계획</p><span>대표 사례 · 평창·영월 DRT, 나주콜버스</span></div><div class="wk"><h3>철도·광역교통</h3><p>광역철도 사전타당성, 철도망 계획, 광역BRT</p><span>대표 사례 · 광주~나주 광역철도, 철도중심 국가간선 마스터플랜</span></div><div class="wk"><h3>생활권 접근성 진단</h3><p>마을 단위로 병원·약국·장보기·공공기관까지 대중교통으로 얼마나 걸리는지 재고, 불편한 마을을 찾아 노선·DRT 대안의 효과를 비교합니다. 특허 출원을 준비하고 있어 결과만 공개합니다.</p><span>대표 사례 · 농촌 중심지·배후마을 분석</span></div><div class="wk"><h3>스마트시티·교통 도구</h3><p>스마트시티 모빌리티 계획, 지자체가 바로 쓰는 웹 진단 도구, 도로용량 분석 소프트웨어</p><span>대표 사례 · 교통민원 진단 지도, KHCS</span></div></div>
+</div></section>
+
+<section class="ceo" id="team"><div class="w">
+ <h2>함께 일하는 사람들</h2>
+ <p class="sub">교통 컨설팅 회사에서 버스 노선 개편, DRT, 철도 타당성, 교통 데이터 분석 과업을 여러 해 함께 해 온 연구진이 그대로 모였습니다. 맡던 과업은 같은 사람들이 끝까지 이어서 수행합니다.</p>
+ <div class="ppl">
+  <div class="pp"><span>연구진</span><h3>교통계획 · 분석</h3><p>노선 개편과 대중교통 계획, DRT 운영계획, 수요 분석, 현장 조사와 보고서 작성까지 과업 전 과정을 맡습니다. 2027년 1월 합류합니다.</p></div>
+  <div class="pp"><span>대표이사</span><h3>강진동</h3><p>교통공학 박사, 교통 분야 특급 엔지니어링기술자. 대학 연구, 서울시 교통운영과장 9년, 컨설팅사 임원을 거쳤습니다.</p><a href="about.html">대표 이력 →</a></div>
+  <div class="pp"><span>자문</span><h3>이의은 교수</h3><p>교통기술사, 명지대학교 교수. 과업 기획과 기술 검토를 자문합니다.</p></div>
+ </div>
+</div></section>
+
+<section id="news"><div class="w">
+ <h2>소식</h2>
+ <div class="news">
 <!--NEWS:START-->
     <article class="nw new"><time datetime="2026-10-22">2026.10.22</time><div><span class="tg">회사</span><h3>나라장터 경쟁입찰참가자격 등록</h3><p>학술·연구용역 분야로 조달 등록을 마쳤습니다.</p></div></article>
   <article class="nw"><time datetime="2026-09-30">2026.09.30</time><div><span class="tg">회사</span><h3>주식회사 스페이스비아 설립</h3><p>경기도 용인시에서 교통·공간 컨설팅 회사로 출발했습니다.</p></div></article>
@@ -383,44 +293,48 @@ c44 -26 121 -113 162 -185 111 -196 194 -329 462 -740 186 -284 308 -475 475
  </div>
 </div></section>
 
-<section class="blk alt" id="company"><div class="wrap">
- <div class="kicker rv">회사 정보</div>
- <h2 class="rv">주식회사 스페이스비아</h2>
- <dl class="info rv">
-  <div><dt>상호</dt><dd>주식회사 스페이스비아 · SpaceVia Inc.</dd></div>
-  <div><dt>대표이사</dt><dd>강진동</dd></div>
-  <div><dt>사업자등록번호</dt><dd>272-87-04053</dd></div>
-  <div><dt>본점</dt><dd>경기도 용인시 기흥구 동백2로 82-25, 동백아펠바움 2025호</dd></div>
-  <div><dt>설립</dt><dd>2026년 9월 30일</dd></div>
-  <div><dt>조달 등록</dt><dd>나라장터 경쟁입찰참가자격 — 학술·연구용역</dd></div>
-  <div><dt>문의</dt><dd>vbration@naver.com</dd></div>
- </dl>
-</div></section>
-
-<section class="blk" id="notice"><div class="wrap">
- <div class="kicker rv">회사 공고</div>
- <h2 class="rv">정관에서 정한<br class="d">공고 게재 장소입니다</h2>
- <div class="notice rv" style="background:var(--g1)">
-  <p>이 페이지는 주식회사 스페이스비아의 정관 제4조에 따라 회사의 공고를 게재하는 장소입니다. 상법에 따른 공고 사항은 이곳에 게시합니다.</p>
-  <div class="empty" style="background:#fff">현재 게시된 공고가 없습니다</div>
+<section class="loc" id="location"><div class="w">
+ <div>
+  <h2>오시는 길</h2>
+  <span class="when">2027년 1월 17일 입주</span>
+  <p class="addr">경기도 용인시 기흥구 기흥로 58-1<br>기흥ICT밸리 SK V1 A동 2602호</p>
+  <div class="how">
+   <div><b>지하철</b><span>수인분당선·용인경전철 기흥역에서 걸어서 5분</span></div>
+   <div><b>자동차</b><span>건물 지하 주차장 (방문 주차는 미리 연락 주세요)</span></div>
+   <div><b>입주 전</b><span>1월 16일까지는 메일로 약속을 잡아 주세요</span></div>
+  </div>
+  <div class="maps"><a class="btn b2" href="https://map.naver.com/p/search/%EA%B8%B0%ED%9D%A5ICT%EB%B0%B8%EB%A6%AC%20SK%20V1">네이버 지도</a><a class="btn b2" href="https://map.kakao.com/?q=%EA%B8%B0%ED%9D%A5ICT%EB%B0%B8%EB%A6%AC%20SK%20V1">카카오맵</a></div>
  </div>
+ <iframe class="map" title="스페이스비아 사무실 위치" loading="lazy" src="https://maps.google.com/maps?q=%EA%B8%B0%ED%9D%A5ICT%EB%B0%B8%EB%A6%AC%20SK%20V1&amp;z=16&amp;output=embed"></iframe>
 </div></section>
 
-<section class="contact" id="contact"><div class="wrap">
- <h2 class="rv">이동과 공간의 문제,<br>함께 풀어보시겠어요?</h2>
- <p class="lead rv">과업 문의와 협업 제안은 메일로 보내주세요.</p>
- <a class="mail rv" href="mailto:vbration@naver.com">vbration@naver.com</a>
+<section class="co" id="company"><div class="w">
+ <div>
+  <h2>회사 정보</h2>
+  <dl class="info">
+   <div><dt>상호</dt><dd>주식회사 스페이스비아 · SpaceVia Inc.</dd></div>
+   <div><dt>대표이사</dt><dd>강진동</dd></div>
+   <div><dt>사업자등록번호</dt><dd>272-87-04053</dd></div>
+   <div><dt>설립</dt><dd>2026년 9월 30일</dd></div>
+   <div><dt>사무실</dt><dd>경기도 용인시 기흥구 기흥로 58-1, 기흥ICT밸리 SK V1 A동 2602호</dd></div>
+   <div><dt>본점</dt><dd>경기도 용인시 기흥구 동백2로 82-25, 동백아펠바움 2025호</dd></div>
+   <div><dt>조달 등록</dt><dd>나라장터 경쟁입찰참가자격 · 학술·연구용역</dd></div>
+  </dl>
+ </div>
+ <div class="nt" id="notice"><h3>회사 공고</h3><p>정관 제4조에 따라 회사의 공고는 이 페이지에 게재합니다.</p><div class="em">현재 게시된 공고가 없습니다</div></div>
 </div></section>
 
+<section class="ct" id="contact"><div class="w">
+ <h2>과업 문의</h2>
+ <p>과업 문의와 협업 제안은 메일로 보내 주세요.</p>
+ <a class="btn" href="mailto:vbration@naver.com">vbration@naver.com</a>
+</div></section>
+</main>
 <footer class="svf"><div class="svf-in">
- <div><div class="svf-logo"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SpaceVia" viewBox="-7.7 11.6 567.9 134"><defs><mask id="svD2f" maskUnits="userSpaceOnUse" x="-17.716623672230654" y="1.6015629742033468" width="587.9148406676783" height="149.73843702579666"><rect x="-17.716623672230654" y="1.6015629742033468" width="587.9148406676783" height="149.73843702579666" fill="#fff"/><polygon points="16.3,139.34 22.3,139.34 68.4,13.601562974203347 62.4,13.601562974203347" fill="#000"/><polygon points="383.2,139.34 389.2,139.34 435.3,13.601562974203347 429.3,13.601562974203347" fill="#000"/></mask></defs><path d="M34.70691957511381 111.52105462822459Q25.265864946889227 111.52105462822459 16.518945371775416 109.18451441578149Q7.772025796661609 106.8479742033384 2.2833763277693477 103.12316388467374L9.448649468892262 87.0022382397572Q14.641433990895296 90.36291350531107 21.423501517450685 92.45858877086494Q28.205569044006072 94.55426403641881 34.85864946889226 94.55426403641881Q39.41789074355083 94.55426403641881 42.126119119878595 93.76911608497724Q44.83434749620637 92.98396813353565 46.09742792109257 91.57107738998482Q47.360508345978765 90.15818664643399 47.360508345978765 88.2920257966616Q47.360508345978765 85.69 44.982238239757216 84.15571699544765Q42.603968133535666 82.6214339908953 38.72363050075873 81.62575872534143Q34.84329286798179 80.63008345978756 30.196752655538695 79.6438808801214Q25.550212443095603 78.65767830045525 20.865739757207894 77.13474582701062Q16.181267071320185 75.611813353566 12.30092943854325 73.13301593323217Q8.420591805766312 70.65421851289832 6.042321699544765 66.59748861911987Q3.6640515933232165 62.540758725341426 3.6640515933232165 56.38075872534142Q3.6640515933232165 49.537974203338386 7.4401062215478 43.8919195751138Q11.216160849772383 38.24586494688923 18.798607738998484 34.862405159332326Q26.381054628224582 31.478945371775424 37.78316388467375 31.478945371775424Q45.28594840667679 31.478945371775424 52.602867981790595 33.163080424886196Q59.91978755690441 34.84721547799697 65.62843702579666 38.22308042488618L58.97902883156297 54.30227617602428Q53.463839150227614 51.33987101669196 48.07763657056145 49.89280349013657Q42.6914339908953 48.44573596358118 37.59729893778452 48.44573596358118Q33.106327769347494 48.44573596358118 30.360166919575114 49.37881638846737Q27.61400606980273 50.311896813353556 26.405925644916543 51.85565250379362Q25.197845220030352 53.399408194233686 25.197845220030352 55.299704097116845Q25.197845220030352 57.825864946889226 27.5761153262519 59.32221547799696Q29.954385432473448 60.81856600910471 33.83472306525038 61.75924127465858Q37.71506069802731 62.69991654021244 42.39953338391502 63.66525417298938Q47.08400606980273 64.63059180576631 51.73054628224583 66.13645675265553Q56.37708649468893 67.64232169954477 60.25742412746587 70.10405159332322Q64.1377617602428 72.56578148710167 66.51603186646435 76.58457890743551Q68.8943019726859 80.60337632776935 68.8943019726859 86.65337632776935Q68.8943019726859 93.38616084977238 65.10117981790592 99.03221547799697Q61.30805766312595 104.67827010622155 53.74647572078908 108.09966236722306Q46.1848937784522 111.52105462822459 34.70691957511381 111.52105462822459Z M117.59400606980273 110.9634597875569Q109.98881638846737 110.9634597875569 104.60073596358117 107.64259484066767Q99.21265553869499 104.32172989377845 96.43423748103186 97.515Q93.65581942336874 90.70827010622155 93.65581942336874 80.20894537177541Q93.65581942336874 69.52375569044005 96.28630500758726 62.734093323216996Q98.91679059180576 55.94443095599393 104.26693854324733 52.66149848254931Q109.61708649468892 49.378566009104695 117.59400606980273 49.378566009104695Q125.75295144157815 49.378566009104695 132.3870864946889 53.15649848254931Q139.02122154779968 56.93443095599393 142.9470864946889 63.834093323217Q146.87295144157815 70.73375569044006 146.87295144157815 80.20894537177541Q146.87295144157815 89.68413505311077 142.9470864946889 96.58379742033384Q139.02122154779968 103.48345978755691 132.3870864946889 107.2234597875569Q125.75295144157815 110.9634597875569 117.59400606980273 110.9634597875569ZM80.14067526555387 131.34V50.3420257966616H100.03581942336874V60.53012898330804L99.9410091047041 80.24308042488619L101.04100910470409 99.95603186646434V131.34ZM113.19008345978756 94.33426403641882Q116.72518968133535 94.33426403641882 119.53962063732928 92.68998103186647Q122.3540515933232 91.0456980273141 124.03246965098634 87.85953717754172Q125.71088770864947 84.67337632776935 125.71088770864947 80.20894537177541Q125.71088770864947 75.63451441578148 124.03246965098634 72.4654210925645Q122.3540515933232 69.2963277693475 119.53962063732928 67.65204476479514Q116.72518968133535 66.00776176024279 113.19008345978756 66.00776176024279Q109.65497723823975 66.00776176024279 106.84054628224582 67.65204476479514Q104.0261153262519 69.2963277693475 102.34769726858877 72.4654210925645Q100.66927921092564 75.63451441578148 100.66927921092564 80.20894537177541Q100.66927921092564 84.67337632776935 102.34769726858877 87.85953717754172Q104.0261153262519 91.0456980273141 106.84054628224582 92.68998103186647Q109.65497723823975 94.33426403641882 113.19008345978756 94.33426403641882Z M195.10210925644918 110.0V98.88624430955994L193.7175948406677 96.16278452200304V75.7179742033384Q193.7175948406677 70.73767830045523 190.68124430955993 68.05219271623672Q187.6448937784522 65.3667071320182 181.11700303490136 65.3667071320182Q176.7397875569044 65.3667071320182 172.35497723823977 66.73411229135053Q167.97016691957512 68.10151745068285 164.86362670713203 70.47219271623672L157.8652731411229 56.36924127465857Q162.94046282245827 52.96683611532625 170.0203148710167 51.172701062215474Q177.10016691957512 49.378566009104695 184.1401669195751 49.378566009104695Q198.66025037936268 49.378566009104695 206.6390895295903 56.018418057663126Q214.6179286798179 62.65827010622155 214.6179286798179 76.90902883156298V110.0ZM177.57421851289834 110.9634597875569Q170.44316388467377 110.9634597875569 165.49316388467378 108.53586494688923Q160.54316388467376 106.10827010622155 157.9619613050076 101.9586077389985Q155.38075872534142 97.80894537177542 155.38075872534142 92.6730804248862Q155.38075872534142 87.15029590288316 158.14594840667678 83.13149848254932Q160.91113808801214 79.11270106221548 166.76012518968133 76.93736342943853Q172.60911229135053 74.7620257966616 181.78843702579667 74.7620257966616H195.93278452200303V85.72797420333839H184.69025037936268Q179.63792867981792 85.72797420333839 177.60105083459788 87.35139226100152Q175.56417298937785 88.97481031866465 175.56417298937785 91.77789074355083Q175.56417298937785 94.448186646434 177.65413125948407 96.11333459787556Q179.7440895295903 97.77848254931715 183.3816009104704 97.77848254931715Q186.8332473444613 97.77848254931715 189.6438808801214 96.0791995447648Q192.4545144157815 94.37991654021245 193.7175948406677 90.86375569044006L196.6003793626707 98.54097116843703Q194.96556904400606 104.70481031866464 190.1748937784522 107.83413505311077Q185.38421851289831 110.9634597875569 177.57421851289834 110.9634597875569Z M260.41581942336876 110.9634597875569Q250.48544006069804 110.9634597875569 242.74558801213962 107.03759484066768Q235.0057359635812 103.11172989377845 230.61141122913506 96.11913505311077Q226.21708649468894 89.12654021244309 226.21708649468894 80.13308042488619Q226.21708649468894 71.10548558421851 230.61141122913506 64.16789074355083Q235.0057359635812 57.23029590288316 242.74558801213962 53.30443095599392Q250.48544006069804 49.378566009104695 260.41581942336876 49.378566009104695Q270.5624430955994 49.378566009104695 277.92868740515934 53.664810318664635Q285.29493171471927 57.95105462822458 288.4014719271624 65.73075872534142L272.25776176024283 74.03016691957512Q270.11468133535664 69.85016691957512 267.0271282245827 67.92896433990896Q263.9395751138088 66.00776176024279 260.30581942336875 66.00776176024279Q256.7365781487102 66.00776176024279 253.77421471927164 67.65204476479514Q250.8118512898331 69.2963277693475 249.09550075872534 72.42748861911988Q247.3791502276176 75.55864946889227 247.3791502276176 80.13308042488619Q247.3791502276176 84.70751138088012 249.09550075872534 87.87660470409712Q250.8118512898331 91.04569802731412 253.77421471927164 92.68998103186647Q256.7365781487102 94.33426403641882 260.30581942336875 94.33426403641882Q263.9395751138088 94.33426403641882 267.0271282245827 92.43012898330804Q270.11468133535664 90.52599393019727 272.25776176024283 86.3118588770865L288.4014719271624 94.61126707132019Q285.29493171471927 102.35683611532625 277.92868740515934 106.66014795144157Q270.5624430955994 110.9634597875569 260.41581942336876 110.9634597875569Z M329.746282245827 110.9634597875569Q319.19003793626706 110.9634597875569 311.302253414264 106.96172989377845Q303.41446889226097 102.96 299.07514415781486 95.96740515933232Q294.7358194233687 88.97481031866465 294.7358194233687 80.13308042488619Q294.7358194233687 71.13962063732929 299.00307663125943 64.18495827010622Q303.2703338391502 57.23029590288316 310.71811836115324 53.30443095599392Q318.16590288315626 49.378566009104695 327.5045523520485 49.378566009104695Q336.3121471927162 49.378566009104695 343.55699924127464 52.98390364188164Q350.80185128983305 56.589241274658576 355.1108383915023 63.4851062215478Q359.41982549317146 70.38097116843703 359.41982549317146 80.26962063732928Q359.41982549317146 81.41894537177542 359.32689301972687 82.84327010622155Q359.2339605462822 84.26759484066768 359.1239605462822 85.45105462822458H311.89231411229133V74.4851062215478H348.0403338391502L340.0898710166919 77.57270106221549Q340.1240060698027 73.5065402124431 338.5347230652503 70.53658194233688Q336.945440060698 67.56662367223066 334.18221168437026 65.90147572078908Q331.41898330804247 64.2363277693475 327.65628224582696 64.2363277693475Q323.8935811836115 64.2363277693475 321.0753528072837 65.90147572078908Q318.25712443095597 67.56662367223066 316.72284142640365 70.55364946889226Q315.18855842185127 73.54067526555386 315.18855842185127 77.6751062215478V80.86894537177542Q315.18855842185127 85.23097116843702 317.0357738998482 88.44179438543247Q318.8829893778452 91.65261760242792 322.2891502276176 93.33483308042489Q325.69531107739 95.01704855842185 330.3797420333839 95.01704855842185Q334.8328224582701 95.01704855842185 337.97157814871014 93.74637329286799Q341.1103338391502 92.47569802731411 344.11446889226096 89.9002124430956L355.1146358118361 101.35172989377845Q350.8511760242792 106.04759484066768 344.56978376327766 108.5055273141123Q338.28839150227617 110.9634597875569 329.746282245827 110.9634597875569Z M395.97003793626703 110.0 363.03455235204854 33.0H386.5369954476479L414.30999241274657 99.64848254931715H400.43079666160844L428.83725341426396 33.0H450.3293171471927L417.4279666160849 110.0Z M457.7484749620637 110.0V50.3420257966616H478.64880880121393V110.0ZM468.1986418816388 43.76113808801213Q462.4368285280728 43.76113808801213 458.93005690440054 40.5748937784522Q455.42328528072835 37.38864946889227 455.42328528072835 32.68135053110774Q455.42328528072835 27.97405159332321 458.93005690440054 24.78780728376328Q462.4368285280728 21.601562974203347 468.1986418816388 21.601562974203347Q473.96045523520485 21.601562974203347 477.4672268588771 24.60194233687406Q480.9739984825493 27.602321699544774 480.9739984825493 32.30962063732929Q480.9739984825493 37.278649468892255 477.48429438543246 40.51989377845219Q473.99459028831564 43.76113808801213 468.1986418816388 43.76113808801213Z M530.6823975720789 110.0V98.88624430955994L529.2978831562974 96.16278452200304V75.7179742033384Q529.2978831562974 70.73767830045523 526.2615326251896 68.05219271623672Q523.2251820940819 65.3667071320182 516.697291350531 65.3667071320182Q512.3200758725341 65.3667071320182 507.93526555386944 66.73411229135053Q503.5504552352048 68.10151745068285 500.4439150227617 70.47219271623672L493.4455614567526 56.36924127465857Q498.520751138088 52.96683611532625 505.60060318664637 51.172701062215474Q512.6804552352048 49.378566009104695 519.7204552352048 49.378566009104695Q534.2405386949923 49.378566009104695 542.2193778452199 56.018418057663126Q550.1982169954476 62.65827010622155 550.1982169954476 76.90902883156298V110.0ZM513.154506828528 110.9634597875569Q506.02345220030344 110.9634597875569 501.07345220030345 108.53586494688923Q496.12345220030346 106.10827010622155 493.54224962063734 101.9586077389985Q490.96104704097115 97.80894537177542 490.96104704097115 92.6730804248862Q490.96104704097115 87.15029590288316 493.7262367223065 83.13149848254932Q496.49142640364187 79.11270106221548 502.34041350531106 76.93736342943853Q508.18940060698026 74.7620257966616 517.3687253414264 74.7620257966616H531.5130728376328V85.72797420333839H520.2705386949924Q515.2182169954476 85.72797420333839 513.1813391502276 87.35139226100152Q511.14446130500755 88.97481031866465 511.14446130500755 91.77789074355083Q511.14446130500755 94.448186646434 513.2344195751137 96.11333459787556Q515.3243778452199 97.77848254931715 518.9618892261001 97.77848254931715Q522.413535660091 97.77848254931715 525.2241691957511 96.0791995447648Q528.0348027314112 94.37991654021245 529.2978831562974 90.86375569044006L532.1806676783004 98.54097116843703Q530.5458573596358 104.70481031866464 525.7551820940819 107.83413505311077Q520.964506828528 110.9634597875569 513.154506828528 110.9634597875569Z" fill="currentColor" mask="url(#svD2f)"/></svg></div><strong>주식회사 스페이스비아</strong> · SpaceVia Inc.<br>대표이사 강진동 · 사업자등록번호 272-87-04053<br>경기도 용인시 기흥구 동백2로 82-25, 동백아펠바움 2025호<br>vbration@naver.com<br>© 2026 SpaceVia Inc.</div>
+ <div><div class="svf-logo"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SpaceVia" viewBox="-7.7 11.6 567.9 134"><defs><mask id="svD2f" maskUnits="userSpaceOnUse" x="-17.716623672230654" y="1.6015629742033468" width="587.9148406676783" height="149.73843702579666"><rect x="-17.716623672230654" y="1.6015629742033468" width="587.9148406676783" height="149.73843702579666" fill="#fff"/><polygon points="16.3,139.34 22.3,139.34 68.4,13.601562974203347 62.4,13.601562974203347" fill="#000"/><polygon points="383.2,139.34 389.2,139.34 435.3,13.601562974203347 429.3,13.601562974203347" fill="#000"/></mask></defs><path d="M34.70691957511381 111.52105462822459Q25.265864946889227 111.52105462822459 16.518945371775416 109.18451441578149Q7.772025796661609 106.8479742033384 2.2833763277693477 103.12316388467374L9.448649468892262 87.0022382397572Q14.641433990895296 90.36291350531107 21.423501517450685 92.45858877086494Q28.205569044006072 94.55426403641881 34.85864946889226 94.55426403641881Q39.41789074355083 94.55426403641881 42.126119119878595 93.76911608497724Q44.83434749620637 92.98396813353565 46.09742792109257 91.57107738998482Q47.360508345978765 90.15818664643399 47.360508345978765 88.2920257966616Q47.360508345978765 85.69 44.982238239757216 84.15571699544765Q42.603968133535666 82.6214339908953 38.72363050075873 81.62575872534143Q34.84329286798179 80.63008345978756 30.196752655538695 79.6438808801214Q25.550212443095603 78.65767830045525 20.865739757207894 77.13474582701062Q16.181267071320185 75.611813353566 12.30092943854325 73.13301593323217Q8.420591805766312 70.65421851289832 6.042321699544765 66.59748861911987Q3.6640515933232165 62.540758725341426 3.6640515933232165 56.38075872534142Q3.6640515933232165 49.537974203338386 7.4401062215478 43.8919195751138Q11.216160849772383 38.24586494688923 18.798607738998484 34.862405159332326Q26.381054628224582 31.478945371775424 37.78316388467375 31.478945371775424Q45.28594840667679 31.478945371775424 52.602867981790595 33.163080424886196Q59.91978755690441 34.84721547799697 65.62843702579666 38.22308042488618L58.97902883156297 54.30227617602428Q53.463839150227614 51.33987101669196 48.07763657056145 49.89280349013657Q42.6914339908953 48.44573596358118 37.59729893778452 48.44573596358118Q33.106327769347494 48.44573596358118 30.360166919575114 49.37881638846737Q27.61400606980273 50.311896813353556 26.405925644916543 51.85565250379362Q25.197845220030352 53.399408194233686 25.197845220030352 55.299704097116845Q25.197845220030352 57.825864946889226 27.5761153262519 59.32221547799696Q29.954385432473448 60.81856600910471 33.83472306525038 61.75924127465858Q37.71506069802731 62.69991654021244 42.39953338391502 63.66525417298938Q47.08400606980273 64.63059180576631 51.73054628224583 66.13645675265553Q56.37708649468893 67.64232169954477 60.25742412746587 70.10405159332322Q64.1377617602428 72.56578148710167 66.51603186646435 76.58457890743551Q68.8943019726859 80.60337632776935 68.8943019726859 86.65337632776935Q68.8943019726859 93.38616084977238 65.10117981790592 99.03221547799697Q61.30805766312595 104.67827010622155 53.74647572078908 108.09966236722306Q46.1848937784522 111.52105462822459 34.70691957511381 111.52105462822459Z M117.59400606980273 110.9634597875569Q109.98881638846737 110.9634597875569 104.60073596358117 107.64259484066767Q99.21265553869499 104.32172989377845 96.43423748103186 97.515Q93.65581942336874 90.70827010622155 93.65581942336874 80.20894537177541Q93.65581942336874 69.52375569044005 96.28630500758726 62.734093323216996Q98.91679059180576 55.94443095599393 104.26693854324733 52.66149848254931Q109.61708649468892 49.378566009104695 117.59400606980273 49.378566009104695Q125.75295144157815 49.378566009104695 132.3870864946889 53.15649848254931Q139.02122154779968 56.93443095599393 142.9470864946889 63.834093323217Q146.87295144157815 70.73375569044006 146.87295144157815 80.20894537177541Q146.87295144157815 89.68413505311077 142.9470864946889 96.58379742033384Q139.02122154779968 103.48345978755691 132.3870864946889 107.2234597875569Q125.75295144157815 110.9634597875569 117.59400606980273 110.9634597875569ZM80.14067526555387 131.34V50.3420257966616H100.03581942336874V60.53012898330804L99.9410091047041 80.24308042488619L101.04100910470409 99.95603186646434V131.34ZM113.19008345978756 94.33426403641882Q116.72518968133535 94.33426403641882 119.53962063732928 92.68998103186647Q122.3540515933232 91.0456980273141 124.03246965098634 87.85953717754172Q125.71088770864947 84.67337632776935 125.71088770864947 80.20894537177541Q125.71088770864947 75.63451441578148 124.03246965098634 72.4654210925645Q122.3540515933232 69.2963277693475 119.53962063732928 67.65204476479514Q116.72518968133535 66.00776176024279 113.19008345978756 66.00776176024279Q109.65497723823975 66.00776176024279 106.84054628224582 67.65204476479514Q104.0261153262519 69.2963277693475 102.34769726858877 72.4654210925645Q100.66927921092564 75.63451441578148 100.66927921092564 80.20894537177541Q100.66927921092564 84.67337632776935 102.34769726858877 87.85953717754172Q104.0261153262519 91.0456980273141 106.84054628224582 92.68998103186647Q109.65497723823975 94.33426403641882 113.19008345978756 94.33426403641882Z M195.10210925644918 110.0V98.88624430955994L193.7175948406677 96.16278452200304V75.7179742033384Q193.7175948406677 70.73767830045523 190.68124430955993 68.05219271623672Q187.6448937784522 65.3667071320182 181.11700303490136 65.3667071320182Q176.7397875569044 65.3667071320182 172.35497723823977 66.73411229135053Q167.97016691957512 68.10151745068285 164.86362670713203 70.47219271623672L157.8652731411229 56.36924127465857Q162.94046282245827 52.96683611532625 170.0203148710167 51.172701062215474Q177.10016691957512 49.378566009104695 184.1401669195751 49.378566009104695Q198.66025037936268 49.378566009104695 206.6390895295903 56.018418057663126Q214.6179286798179 62.65827010622155 214.6179286798179 76.90902883156298V110.0ZM177.57421851289834 110.9634597875569Q170.44316388467377 110.9634597875569 165.49316388467378 108.53586494688923Q160.54316388467376 106.10827010622155 157.9619613050076 101.9586077389985Q155.38075872534142 97.80894537177542 155.38075872534142 92.6730804248862Q155.38075872534142 87.15029590288316 158.14594840667678 83.13149848254932Q160.91113808801214 79.11270106221548 166.76012518968133 76.93736342943853Q172.60911229135053 74.7620257966616 181.78843702579667 74.7620257966616H195.93278452200303V85.72797420333839H184.69025037936268Q179.63792867981792 85.72797420333839 177.60105083459788 87.35139226100152Q175.56417298937785 88.97481031866465 175.56417298937785 91.77789074355083Q175.56417298937785 94.448186646434 177.65413125948407 96.11333459787556Q179.7440895295903 97.77848254931715 183.3816009104704 97.77848254931715Q186.8332473444613 97.77848254931715 189.6438808801214 96.0791995447648Q192.4545144157815 94.37991654021245 193.7175948406677 90.86375569044006L196.6003793626707 98.54097116843703Q194.96556904400606 104.70481031866464 190.1748937784522 107.83413505311077Q185.38421851289831 110.9634597875569 177.57421851289834 110.9634597875569Z M260.41581942336876 110.9634597875569Q250.48544006069804 110.9634597875569 242.74558801213962 107.03759484066768Q235.0057359635812 103.11172989377845 230.61141122913506 96.11913505311077Q226.21708649468894 89.12654021244309 226.21708649468894 80.13308042488619Q226.21708649468894 71.10548558421851 230.61141122913506 64.16789074355083Q235.0057359635812 57.23029590288316 242.74558801213962 53.30443095599392Q250.48544006069804 49.378566009104695 260.41581942336876 49.378566009104695Q270.5624430955994 49.378566009104695 277.92868740515934 53.664810318664635Q285.29493171471927 57.95105462822458 288.4014719271624 65.73075872534142L272.25776176024283 74.03016691957512Q270.11468133535664 69.85016691957512 267.0271282245827 67.92896433990896Q263.9395751138088 66.00776176024279 260.30581942336875 66.00776176024279Q256.7365781487102 66.00776176024279 253.77421471927164 67.65204476479514Q250.8118512898331 69.2963277693475 249.09550075872534 72.42748861911988Q247.3791502276176 75.55864946889227 247.3791502276176 80.13308042488619Q247.3791502276176 84.70751138088012 249.09550075872534 87.87660470409712Q250.8118512898331 91.04569802731412 253.77421471927164 92.68998103186647Q256.7365781487102 94.33426403641882 260.30581942336875 94.33426403641882Q263.9395751138088 94.33426403641882 267.0271282245827 92.43012898330804Q270.11468133535664 90.52599393019727 272.25776176024283 86.3118588770865L288.4014719271624 94.61126707132019Q285.29493171471927 102.35683611532625 277.92868740515934 106.66014795144157Q270.5624430955994 110.9634597875569 260.41581942336876 110.9634597875569Z M329.746282245827 110.9634597875569Q319.19003793626706 110.9634597875569 311.302253414264 106.96172989377845Q303.41446889226097 102.96 299.07514415781486 95.96740515933232Q294.7358194233687 88.97481031866465 294.7358194233687 80.13308042488619Q294.7358194233687 71.13962063732929 299.00307663125943 64.18495827010622Q303.2703338391502 57.23029590288316 310.71811836115324 53.30443095599392Q318.16590288315626 49.378566009104695 327.5045523520485 49.378566009104695Q336.3121471927162 49.378566009104695 343.55699924127464 52.98390364188164Q350.80185128983305 56.589241274658576 355.1108383915023 63.4851062215478Q359.41982549317146 70.38097116843703 359.41982549317146 80.26962063732928Q359.41982549317146 81.41894537177542 359.32689301972687 82.84327010622155Q359.2339605462822 84.26759484066768 359.1239605462822 85.45105462822458H311.89231411229133V74.4851062215478H348.0403338391502L340.0898710166919 77.57270106221549Q340.1240060698027 73.5065402124431 338.5347230652503 70.53658194233688Q336.945440060698 67.56662367223066 334.18221168437026 65.90147572078908Q331.41898330804247 64.2363277693475 327.65628224582696 64.2363277693475Q323.8935811836115 64.2363277693475 321.0753528072837 65.90147572078908Q318.25712443095597 67.56662367223066 316.72284142640365 70.55364946889226Q315.18855842185127 73.54067526555386 315.18855842185127 77.6751062215478V80.86894537177542Q315.18855842185127 85.23097116843702 317.0357738998482 88.44179438543247Q318.8829893778452 91.65261760242792 322.2891502276176 93.33483308042489Q325.69531107739 95.01704855842185 330.3797420333839 95.01704855842185Q334.8328224582701 95.01704855842185 337.97157814871014 93.74637329286799Q341.1103338391502 92.47569802731411 344.11446889226096 89.9002124430956L355.1146358118361 101.35172989377845Q350.8511760242792 106.04759484066768 344.56978376327766 108.5055273141123Q338.28839150227617 110.9634597875569 329.746282245827 110.9634597875569Z M395.97003793626703 110.0 363.03455235204854 33.0H386.5369954476479L414.30999241274657 99.64848254931715H400.43079666160844L428.83725341426396 33.0H450.3293171471927L417.4279666160849 110.0Z M457.7484749620637 110.0V50.3420257966616H478.64880880121393V110.0ZM468.1986418816388 43.76113808801213Q462.4368285280728 43.76113808801213 458.93005690440054 40.5748937784522Q455.42328528072835 37.38864946889227 455.42328528072835 32.68135053110774Q455.42328528072835 27.97405159332321 458.93005690440054 24.78780728376328Q462.4368285280728 21.601562974203347 468.1986418816388 21.601562974203347Q473.96045523520485 21.601562974203347 477.4672268588771 24.60194233687406Q480.9739984825493 27.602321699544774 480.9739984825493 32.30962063732929Q480.9739984825493 37.278649468892255 477.48429438543246 40.51989377845219Q473.99459028831564 43.76113808801213 468.1986418816388 43.76113808801213Z M530.6823975720789 110.0V98.88624430955994L529.2978831562974 96.16278452200304V75.7179742033384Q529.2978831562974 70.73767830045523 526.2615326251896 68.05219271623672Q523.2251820940819 65.3667071320182 516.697291350531 65.3667071320182Q512.3200758725341 65.3667071320182 507.93526555386944 66.73411229135053Q503.5504552352048 68.10151745068285 500.4439150227617 70.47219271623672L493.4455614567526 56.36924127465857Q498.520751138088 52.96683611532625 505.60060318664637 51.172701062215474Q512.6804552352048 49.378566009104695 519.7204552352048 49.378566009104695Q534.2405386949923 49.378566009104695 542.2193778452199 56.018418057663126Q550.1982169954476 62.65827010622155 550.1982169954476 76.90902883156298V110.0ZM513.154506828528 110.9634597875569Q506.02345220030344 110.9634597875569 501.07345220030345 108.53586494688923Q496.12345220030346 106.10827010622155 493.54224962063734 101.9586077389985Q490.96104704097115 97.80894537177542 490.96104704097115 92.6730804248862Q490.96104704097115 87.15029590288316 493.7262367223065 83.13149848254932Q496.49142640364187 79.11270106221548 502.34041350531106 76.93736342943853Q508.18940060698026 74.7620257966616 517.3687253414264 74.7620257966616H531.5130728376328V85.72797420333839H520.2705386949924Q515.2182169954476 85.72797420333839 513.1813391502276 87.35139226100152Q511.14446130500755 88.97481031866465 511.14446130500755 91.77789074355083Q511.14446130500755 94.448186646434 513.2344195751137 96.11333459787556Q515.3243778452199 97.77848254931715 518.9618892261001 97.77848254931715Q522.413535660091 97.77848254931715 525.2241691957511 96.0791995447648Q528.0348027314112 94.37991654021245 529.2978831562974 90.86375569044006L532.1806676783004 98.54097116843703Q530.5458573596358 104.70481031866464 525.7551820940819 107.83413505311077Q520.964506828528 110.9634597875569 513.154506828528 110.9634597875569Z" fill="currentColor" mask="url(#svD2f)"/></svg></div><strong>주식회사 스페이스비아</strong> · SpaceVia Inc.<br>대표이사 강진동 · 사업자등록번호 272-87-04053<br>사무실 경기도 용인시 기흥구 기흥로 58-1, 기흥ICT밸리 SK V1 A동 2602호<br>vbration@naver.com<br>© 2026 SpaceVia Inc.</div>
  <div><strong>회사 공고</strong><br><a href="index.html#notice">정관 제4조에 따른 공고 게재 장소 →</a></div>
 </div></footer>
 <script>(function(){var h=document.getElementById('svh');function f(){h.classList.toggle('sc',scrollY>8)}addEventListener('scroll',f,{passive:true});f()})()</script>
-<script>document.querySelectorAll('.rv').forEach(function(el){if(el.getBoundingClientRect().top<innerHeight)el.classList.add('on')});
-document.documentElement.classList.add('js');
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});
-document.querySelectorAll('.rv:not(.on)').forEach(function(el,i){el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});</script>
 <script>
 /* 소식: news 브랜치의 news.json을 읽어 표시 (실패하면 위 기본 카드 유지) */
 (function(){var box=document.querySelector('#news .news');if(!box||!window.fetch)return;
