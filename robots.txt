@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.spacevia.co.kr/sitemap.xml
+Sitemap: https://spacevia.co.kr/sitemap.xml
